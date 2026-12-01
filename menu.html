@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Coffee House</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="menu-page">
+    <header class="navbar">
+        <a class="logo" href="index.html" aria-label="Coffee House home">
+            <img src="assets/coffee house logo.png" alt="Coffee House">
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+            <span aria-hidden="true">&#9776;</span>
+        </button>
+        <nav aria-label="Main navigation">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active" aria-current="page">Menu</a></li>
+                <li><a href="About.html">Our Story</a></li>
+                <li><a href="index.html#order">Order</a></li>
+                <li><a href="index.html#visit">Visit</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <header class="menu-header">
+        <p class="eyebrow">Freshly brewed, just for you</p>
+        <h1>Our Menu</h1>
+        <p>Discover comforting favorites, vibrant teas, and freshly baked bites.</p>
+    </header>
+
+    <main class="menu-container">
+        <section class="menu-section" aria-labelledby="coffee-heading">
+            <h2 id="coffee-heading">Espresso &amp; Coffee</h2>
+            <div class="menu-grid">
+                <article class="menu-item">
+                    <img src="assets/fist.jpg" alt="Espresso in a small cup">
+                    <div class="item-header">
+                        <h3>Espresso</h3>
+                        <span class="price">$3.00</span>
+                    </div>
+                    <p class="item-desc">A strong, concentrated shot with a rich crema and deep flavor.</p>
+                </article>
+                <article class="menu-item">
+                    <img src="assets/second.jpg" alt="Cappuccino topped with milk foam">
+                    <div class="item-header">
+                        <h3>Cappuccino</h3>
+                        <span class="price">$4.00</span>
+                    </div>
+                    <p class="item-desc">Espresso balanced with steamed milk and a soft layer of foam.</p>
+                </article>
+                <article class="menu-item">
+                    <img src="assets/third.jpg" alt="Pour-over coffee">
+                    <div class="item-header">
+                        <h3>Pour Over <span>(V60)</span></h3>
+                        <span class="price">$4.50</span>
+                    </div>
+                    <p class="item-desc">Hand-brewed single-origin coffee with bright, nuanced flavors.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-section" aria-labelledby="tea-heading">
+            <h2 id="tea-heading">Tea &amp; Non-Coffee</h2>
+            <div class="menu-grid">
+                <article class="menu-item">
+                    <img src="assets/forth.jpg" alt="A cup of green tea">
+                    <div class="item-header">
+                        <h3>Green Tea</h3>
+                        <span class="price">$2.50</span>
+                    </div>
+                    <p class="item-desc">A soothing, refreshing brew made from Eden tea leaves.</p>
+                </article>
+                <article class="menu-item">
+                    <img src="assets/fifth.jpg" alt="A cup of herbal tea">
+                    <div class="item-header">
+                        <h3>Herbal Tea</h3>
+                        <span class="price">$2.00</span>
+                    </div>
+                    <p class="item-desc">A caffeine-free blend of fragrant herbs, flowers, and fruits.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-section" aria-labelledby="bakery-heading">
+            <h2 id="bakery-heading">Bakery &amp; Bites</h2>
+            <div class="menu-grid">
+                <article class="menu-item">
+                    <img src="assets/second.jpg" alt="Freshly baked croissant">
+                    <div class="item-header">
+                        <h3>Croissant</h3>
+                        <span class="price">$3.50</span>
+                    </div>
+                    <p class="item-desc">A golden, buttery pastry with delicate, flaky layers.</p>
+                </article>
+                <article class="menu-item">
+                    <img src="assets/fist.jpg" alt="Fresh baked muffin">
+                    <div class="item-header">
+                        <h3>Muffin</h3>
+                        <span class="price">$2.50</span>
+                    </div>
+                    <p class="item-desc">A soft, moist baked treat, baked fresh and available in daily flavors.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a class="footer-logo" href="index.html">Coffee House</a>
+                <p>Good coffee, warm welcomes, and a little room in your day to enjoy both.</p>
+            </div>
+            <div class="footer-column">
+                <h2>Explore</h2>
+                <a href="menu.html">Our menu</a>
+                <a href="About.html">Our story</a>
+                <a href="index.html#visit">Hours &amp; location</a>
+            </div>
+            <div class="footer-column">
+                <h2>Say hello</h2>
+                <a href="tel:+254112229148">+254112229148
+                
+                </a>
+                <p>123 Main Street, Suite 100</p>
+            </div>
+            <div class="footer-hours">
+                <h2>Pouring daily</h2>
+                <p>Mon – Fri <span>6:30 AM – 6:00 PM</span></p>
+                <p>Sat – Sun <span>7:30 AM – 7:00 PM</span></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Coffee House. All rights reserved.</p>
+            <a href="index.html">Back to home &uarr;</a>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
